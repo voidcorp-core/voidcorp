@@ -3,7 +3,7 @@
 ## Stack Technique
 - Next.js 15, React 19, TailwindCSS 4, Motion/React, next-intl (FR/EN)
 - Site vitrine holding : voidcorp.io
-- Entités : Void Factory, Volpio
+- Entités : Void Factory, VoidEdge (marque ; Volpio reste la raison sociale)
 
 ## Philosophie
 > "Du vide naît la structure" — Build More. Move Fast. Be Better.

@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl"
 
 import { Link } from "@/navigation"
-import { umamiEvent } from "lib/analytics"
+import { trackEvent } from "lib/analytics"
 
 const LEGAL_LINK_CLASS =
   "inline-flex min-h-11 items-center text-violet-300/60 underline-offset-4 transition-colors duration-300 hover:text-violet-300 hover:underline focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:outline-none"
@@ -18,7 +18,7 @@ export function Footer() {
         <div className="mb-8 flex items-center justify-center gap-6">
           <a
             href="https://www.linkedin.com/in/florentpellegrin/"
-            {...umamiEvent("social-click", { network: "linkedin" })}
+            {...trackEvent("social-click", { network: "linkedin" })}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={t("footer.social.linkedin")}
@@ -30,7 +30,7 @@ export function Footer() {
           </a>
           <a
             href="https://x.com/fl0pe_"
-            {...umamiEvent("social-click", { network: "x" })}
+            {...trackEvent("social-click", { network: "x" })}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={t("footer.social.twitter")}
@@ -42,7 +42,7 @@ export function Footer() {
           </a>
           <a
             href="https://github.com/folpe"
-            {...umamiEvent("social-click", { network: "github" })}
+            {...trackEvent("social-click", { network: "github" })}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={t("footer.social.github")}

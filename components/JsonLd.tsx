@@ -9,7 +9,7 @@ export function JsonLd() {
     url: baseUrl,
     logo: `${baseUrl}/VoidCorp-onlyvoid-dark.png`,
     description:
-      "Holding créative. Conseille avec Volpio et construit ses propres produits, listés avec leur statut réel.",
+      "Holding créative. Accompagne les dirigeants avec VoidEdge et construit ses propres produits, listés avec leur statut réel.",
     foundingDate: "2024",
     foundingLocation: {
       "@type": "Place",
@@ -36,9 +36,10 @@ export function JsonLd() {
     subOrganization: [
       {
         "@type": "Organization",
-        name: "Volpio",
-        url: "https://volpio.com",
-        description: "Conseil et opérations.",
+        name: "VoidEdge",
+        legalName: "Volpio",
+        url: "https://voidedge.fr",
+        description: "Accompagnement IA des dirigeants de TPE-PME.",
       },
     ],
   }
