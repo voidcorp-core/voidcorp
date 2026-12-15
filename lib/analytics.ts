@@ -4,7 +4,7 @@
 type EventProperties = {
   "cta-projects": Record<string, never>
   "cta-ecosystem": Record<string, never>
-  "ecosystem-card": { target: "projects" | "volpio" | "investments" }
+  "ecosystem-card": { target: "projects" | "voidedge" | "investments" }
   "project-open": { project: string; placement: "featured" | "list" }
   "language-switch": { locale: string }
   "social-click": { network: "linkedin" | "x" | "github" }

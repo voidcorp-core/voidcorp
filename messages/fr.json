@@ -27,10 +27,10 @@
   "ecosystem": {
     "title": "L'Écosystème",
     "subtitle": "Là où l'innovation prend forme",
-    "volpio": {
-      "name": "Volpio",
-      "tagline": "Conseil et opérations",
-      "description": "L'intelligence en mouvement."
+    "voidedge": {
+      "name": "VoidEdge",
+      "tagline": "Accompagnement IA des dirigeants de TPE-PME",
+      "description": "Les process remis en ordre, puis l'équipe construit ses outils IA."
     },
     "projects": {
       "name": "Projets",

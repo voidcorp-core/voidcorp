@@ -11,6 +11,15 @@ test("home leads to the projects page", async ({ page }) => {
   }
 })
 
+test("the ecosystem leads to VoidEdge, not Volpio", async ({ page }) => {
+  await page.goto("./")
+
+  const card = page.getByRole("link", { name: /VoidEdge/ })
+  await expect(card).toHaveAttribute("href", "https://voidedge.fr")
+  await expect(card).toHaveAttribute("data-umami-event-target", "voidedge")
+  await expect(page.getByText("Volpio")).toHaveCount(0)
+})
+
 test("the projects page has a localized English address", async ({ page }) => {
   await page.goto("./en/projects")
 

@@ -37,10 +37,10 @@ export function EcosystemSection() {
             destination={{ kind: "internal", href: "/projets" }}
           />
           <EcosystemCard
-            cardKey="volpio"
+            cardKey="voidedge"
             accentColor="orange"
             delay={0.2}
-            destination={{ kind: "external", href: "https://volpio.com" }}
+            destination={{ kind: "external", href: "https://voidedge.fr" }}
           />
           <EcosystemCard
             cardKey="investments"

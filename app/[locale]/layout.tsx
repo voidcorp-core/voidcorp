@@ -24,12 +24,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : "Void Corp | Du vide naît la structure"
 
   const description = isEnglish
-    ? "Void Corp is the creative holding of the Volpio and Void Factory ecosystem. We build SaaS, even imperfect ones. Build More. Move Fast. Be Better."
-    : "Void Corp est la holding créative de l'écosystème Volpio et Void Factory. Nous construisons des SaaS, même imparfaits. Build More. Move Fast. Be Better."
+    ? "Void Corp is the creative holding of the VoidEdge and Void Factory ecosystem. We build SaaS, even imperfect ones. Build More. Move Fast. Be Better."
+    : "Void Corp est la holding créative de l'écosystème VoidEdge et Void Factory. Nous construisons des SaaS, même imparfaits. Build More. Move Fast. Be Better."
 
   const ogDescription = isEnglish
-    ? "The creative holding of the Volpio and Void Factory ecosystem. Build More. Move Fast. Be Better."
-    : "La holding créative de l'écosystème Volpio et Void Factory. Build More. Move Fast. Be Better."
+    ? "The creative holding of the VoidEdge and Void Factory ecosystem. Build More. Move Fast. Be Better."
+    : "La holding créative de l'écosystème VoidEdge et Void Factory. Build More. Move Fast. Be Better."
 
   const canonicalUrl = isEnglish ? `${baseUrl}/en` : baseUrl
 
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "startup",
       "MVP",
       "Void Factory",
-      "Volpio",
+      "VoidEdge",
       "automatisation",
       "IA",
     ],

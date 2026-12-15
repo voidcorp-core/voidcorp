@@ -36,7 +36,7 @@ const accentStyles = {
 
 const icons = {
   projects: FolderKanban,
-  volpio: Flame,
+  voidedge: Flame,
   investments: Handshake,
 }
 

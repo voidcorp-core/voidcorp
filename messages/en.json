@@ -27,10 +27,10 @@
   "ecosystem": {
     "title": "The Ecosystem",
     "subtitle": "Where innovation takes form",
-    "volpio": {
-      "name": "Volpio",
-      "tagline": "Consulting and operations",
-      "description": "Intelligence in motion."
+    "voidedge": {
+      "name": "VoidEdge",
+      "tagline": "AI guidance for small business leaders",
+      "description": "Processes put in order, then the team builds its own AI tools."
     },
     "projects": {
       "name": "Projects",
