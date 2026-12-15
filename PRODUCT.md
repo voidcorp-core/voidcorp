@@ -36,7 +36,7 @@ A holding that publishes its own ledger: what is live, what is internal, what wa
   - **NebulaBox**: shared gift lists where reservations stay hidden from the list owner. Taken to beta, then stopped.
   - **Root**: the root project. In reflection. Say nothing more publicly.
 - Bilingual: French default, English at /en (next-intl, `localePrefix: as-needed`).
-- Analytics: self-hosted Umami at umami.voidcorp.io.
+- Analytics: PostHog EU, project "voidcorp.io" (id 401056, organization Void Corp), cookieless audience measurement only, no replay and no consent banner. Requests go through the /ingest proxy. Umami was removed on 2026-12-15.
 - Deployed on Vercel.
 
 ## Capabilities and Constraints

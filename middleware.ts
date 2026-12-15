@@ -4,6 +4,6 @@ import { routing } from "./routing"
 export default createMiddleware(routing)
 
 export const config = {
-  // Exclude api, Next internals, Vercel internals and files with an extension.
-  matcher: ["/((?!api|_next|_vercel|.*\\..*).*)"],
+  // Exclude api, the PostHog proxy, Next internals, Vercel internals and files with an extension.
+  matcher: ["/((?!api|ingest|_next|_vercel|.*\\..*).*)"],
 }

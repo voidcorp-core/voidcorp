@@ -7,7 +7,6 @@ import type { Locale } from "@/routing"
 import { Footer } from "components/Footer"
 import { Header } from "components/Header"
 import { LegalSection } from "components/LegalSection"
-import { ReplayConsentSettings } from "components/ReplayConsent"
 import { pageMetadata } from "lib/site"
 
 type Props = { params: Promise<{ locale: Locale }> }
@@ -26,7 +25,7 @@ export default async function Privacy({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
   const t = await getTranslations("privacy")
-  const items = (key: "audience" | "replays" | "recipients") => Items.parse(t.raw(`${key}.items`))
+  const items = (key: "audience" | "recipients") => Items.parse(t.raw(`${key}.items`))
 
   return (
     <div className="relative min-h-screen bg-void-bg text-white">
@@ -48,12 +47,6 @@ export default async function Privacy({ params }: Props) {
             <p>{t("audience.body")}</p>
             <List items={items("audience")} />
             <p>{t("audience.basis")}</p>
-          </LegalSection>
-
-          <LegalSection title={t("replays.title")}>
-            <p>{t("replays.body")}</p>
-            <List items={items("replays")} />
-            <p>{t("replays.basis")}</p>
           </LegalSection>
 
           <LegalSection title={t("storage.title")}>
@@ -94,11 +87,6 @@ export default async function Privacy({ params }: Props) {
                 ),
               })}
             </p>
-          </LegalSection>
-
-          <LegalSection id="choix" title={t("settings.title")}>
-            <p>{t("settings.body")}</p>
-            <ReplayConsentSettings />
           </LegalSection>
 
           <Link

@@ -1,12 +1,10 @@
 import "styles/tailwind.css"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import Script from "next/script"
 import { NextIntlClientProvider } from "next-intl"
 import { getMessages } from "next-intl/server"
 
 import { JsonLd } from "components/JsonLd"
-import { ReplayConsent } from "components/ReplayConsent"
 import { type Locale, locales } from "../../i18n"
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://voidcorp.io"
@@ -133,16 +131,8 @@ export default async function RootLayout({
         <JsonLd />
       </head>
       <body>
-        <Script
-          defer
-          src="https://umami.voidcorp.io/u.js"
-          data-website-id="a92c4abb-ab24-4e97-843b-b21873cdab88"
-          strategy="afterInteractive"
-        />
         <NextIntlClientProvider messages={messages}>
           {children}
-          {/* Session replays and heatmaps load only after the visitor consents. */}
-          <ReplayConsent />
         </NextIntlClientProvider>
       </body>
     </html>

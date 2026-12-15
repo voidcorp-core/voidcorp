@@ -118,25 +118,13 @@
     "othersHeading": "Les autres projets",
     "previewAlt": "Page d'accueil de {name}"
   },
-  "consent": {
-    "label": "Enregistrement des sessions",
-    "text": "Nous aimerions enregistrer anonymement votre navigation (clics, défilement) pour améliorer le site. Les champs de saisie sont masqués. Rien n'est enregistré sans votre accord.",
-    "link": "En savoir plus",
-    "accept": "Accepter",
-    "refuse": "Refuser",
-    "status": {
-      "granted": "Vous avez accepté l'enregistrement des sessions.",
-      "denied": "Vous avez refusé l'enregistrement des sessions.",
-      "unset": "Vous n'avez pas encore fait de choix sur l'enregistrement des sessions."
-    }
-  },
   "privacy": {
     "metaTitle": "Politique de confidentialité",
     "metaDescription": "Les données que voidcorp.io collecte, pourquoi, combien de temps, et comment exercer vos droits.",
     "badge": "Confidentialité",
     "title": "Politique de confidentialité",
-    "updated": "Mise à jour le 20 octobre 2026",
-    "lead": "voidcorp.io ne demande ni compte, ni formulaire, et ne dépose aucun cookie. Deux traitements tournent sur le site : une mesure d'audience, et un enregistrement des sessions uniquement si vous l'acceptez.",
+    "updated": "Mise à jour le 15 décembre 2026",
+    "lead": "voidcorp.io ne demande ni compte, ni formulaire, et ne dépose aucun cookie. Un seul traitement tourne sur le site : une mesure d'audience sans cookie.",
     "back": "Retour à l'accueil",
     "controller": {
       "title": "Responsable du traitement",
@@ -144,50 +132,36 @@
     },
     "audience": {
       "title": "Mesure d'audience",
-      "body": "Nous utilisons Umami, un outil de mesure d'audience sans cookie, pour savoir quelles pages sont consultées et quels liens sont cliqués. Votre adresse IP sert à déduire votre pays puis n'est pas conservée.",
+      "body": "Nous utilisons PostHog, en mode sans cookie, pour savoir quelles pages sont consultées et quels liens sont cliqués. Pour compter les visiteurs sans cookie, PostHog calcule sur ses serveurs une empreinte à partir de votre adresse IP et de votre navigateur. L'adresse IP n'est pas conservée et ne sert pas à déduire votre pays.",
       "items": [
         "Pages consultées et site de provenance",
         "Type d'appareil, navigateur, système d'exploitation et langue",
-        "Pays, déduit de l'adresse IP",
-        "Clics sur les liens principaux (projets, réseaux sociaux, changement de langue)"
+        "Clics sur les liens et les boutons, dont les liens principaux (projets, écosystème, réseaux sociaux, changement de langue)",
+        "Temps de chargement des pages"
       ],
-      "basis": "Base légale : notre intérêt légitime à mesurer l'audience du site. Ce traitement est strictement limité à la mesure d'audience et dispensé de consentement."
-    },
-    "replays": {
-      "title": "Enregistrement des sessions et cartes de chaleur",
-      "body": "Si vous l'acceptez, Umami enregistre votre navigation pour nous montrer comment le site est utilisé et où il peut être amélioré. Seule une partie des visites est enregistrée, chacune limitée à quelques minutes.",
-      "items": [
-        "Mouvements de la souris, clics et défilement",
-        "Structure des pages affichées",
-        "Les champs de saisie sont masqués avant l'envoi"
-      ],
-      "basis": "Base légale : votre consentement, que vous pouvez retirer à tout moment en bas de cette page."
+      "basis": "Base légale : notre intérêt légitime à mesurer l'audience du site. Ce traitement est strictement limité à la mesure d'audience et dispensé de consentement. Aucun enregistrement de session n'est fait."
     },
     "storage": {
       "title": "Ce qui est stocké sur votre appareil",
-      "body": "Aucun cookie. Votre choix sur l'enregistrement des sessions est conservé dans le stockage local de votre navigateur pendant six mois, puis la question vous est reposée."
+      "body": "Rien. La mesure d'audience ne dépose aucun cookie et n'écrit rien dans le stockage de votre navigateur."
     },
     "recipients": {
       "title": "Destinataires et sous-traitants",
-      "body": "Les données ne sont ni vendues ni partagées à des fins publicitaires. Umami est auto-hébergé sur un serveur de VOID CORP situé en France : les statistiques et les enregistrements y sont stockés et ne quittent pas l'Union européenne. Seuls ces prestataires techniques interviennent :",
+      "body": "Les données ne sont ni vendues ni partagées à des fins publicitaires. Seuls ces prestataires techniques interviennent :",
       "items": [
-        "Vercel Inc. (États-Unis) : hébergement du site",
-        "Cloudflare Inc. (États-Unis) : réseau de diffusion par lequel transitent les requêtes vers notre instance Umami, sans y stocker les données"
+        "Vercel Inc. (États-Unis) : hébergement du site, par lequel transitent aussi les requêtes de mesure d'audience",
+        "PostHog Inc. (États-Unis) : mesure d'audience, avec des données hébergées dans l'Union européenne (Francfort)"
       ],
-      "transfers": "Ces prestataires adhèrent au Data Privacy Framework UE - États-Unis, qui encadre les transferts de données hors de l'Union européenne."
+      "transfers": "Vercel adhère au Data Privacy Framework UE - États-Unis, qui encadre les transferts de données hors de l'Union européenne. Les données de mesure d'audience sont stockées dans l'Union européenne."
     },
     "retention": {
       "title": "Durée de conservation",
-      "body": "Les données de mesure d'audience et les enregistrements de sessions sont conservés 25 mois au plus, puis supprimés."
+      "body": "Les données de mesure d'audience sont conservées 24 mois, puis supprimées lors du nettoyage mensuel suivant."
     },
     "rights": {
       "title": "Vos droits",
       "body": "Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité sur vos données. Pour les exercer, écrivez à <email>admin@voidcorp.io</email>. Nous répondons sous un mois.",
       "complaint": "Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la <cnil>CNIL</cnil>."
-    },
-    "settings": {
-      "title": "Votre choix",
-      "body": "Modifiez ici votre réponse sur l'enregistrement des sessions. Elle prend effet immédiatement."
     }
   },
   "legal": {
